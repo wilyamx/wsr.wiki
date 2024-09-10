@@ -1,1 +1,1 @@
-WSRNetworking
+Requires to `import WSRNetworking` before using it.
