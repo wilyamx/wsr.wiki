@@ -1,6 +1,4 @@
-A lightweight, pure-Swift library for customizing your components and apply swift concurrency.
-
-## WSRComponents
+## Basic UIs
 
 UI Declaration
 
