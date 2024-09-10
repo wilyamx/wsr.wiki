@@ -1,1 +1,1 @@
-WSRUtils
+Requires to `import WSRUtils` before using it.
