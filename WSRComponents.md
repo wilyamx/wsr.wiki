@@ -275,6 +275,6 @@ class WSREPresentViewController: WSREViewController {
 }
 ```
 
-## WSRNetworking
+## Collection Views
 
-## WSRUtils
+## Activity Indicator
