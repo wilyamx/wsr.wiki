@@ -1,3 +1,5 @@
+Requires to `import WSRComponents` before using it.
+
 ## Basic Components
 
 UI Declaration
