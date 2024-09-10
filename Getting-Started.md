@@ -64,7 +64,6 @@ override func setupBindings() {
 
 override func setupActions() {
     roomTextField.becomeFirstResponder()
-    keyboardAppear = self
     
     createButton.tapHandlerAsync = { _ in
         wsrLogger.info(message: "createButton.tapHandlerAsync")
@@ -80,6 +79,11 @@ override func setupActions() {
 Keyboard
 
 ```
+override func setupActions() {
+    roomTextField.becomeFirstResponder()
+    keyboardAppear = self
+}
+
 extension WSRECreateChatRoomViewController: ViewControllerKeyboardAppear {
     func willShowKeyboard(frame: CGRect, duration: TimeInterval, curve: UIView.AnimationCurve) {
         containerViewCenterYConstraint?.constant = -abs((verticalStackView.frame.height) - frame.height) - 40
