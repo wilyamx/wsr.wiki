@@ -2,11 +2,23 @@ A lightweight, pure-Swift library for customizing your components and apply swif
 
 ## WSRComponents
 
-- [x] Follows MVVM Architectural Design Pattern
-- [x] Swift Concurrency Support Back to iOS 17
-- [x] Combine Support
-- [x] Custom Wrappers
-- [x] Custom Logger
+
+```
+private lazy var containerView: WSRView = {
+    let view = WSRView()
+    view.backgroundColor = .white
+    view.layer.cornerRadius = 12
+    return view
+}()
+
+private lazy var verticalStackView: UIStackView = {
+    let view = UIStackView()
+    view.axis = .vertical
+    view.spacing = 0
+    view.alignment = .leading
+    return view
+}()
+```
 
 ## WSRNetworking
 
