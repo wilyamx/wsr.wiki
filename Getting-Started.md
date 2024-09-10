@@ -11,7 +11,8 @@ private lazy var containerView: WSRView = {
     view.layer.cornerRadius = 12
     return view
 }()
-
+```
+```
 private lazy var verticalStackView: UIStackView = {
     let view = UIStackView()
     view.axis = .vertical
@@ -19,7 +20,8 @@ private lazy var verticalStackView: UIStackView = {
     view.alignment = .leading
     return view
 }()
-
+```
+```
 private lazy var titleTextLabel: UILabel = {
     let view = UILabel()
     view.textAlignment = .center
@@ -29,13 +31,15 @@ private lazy var titleTextLabel: UILabel = {
     view.text = "New Chat Room"
     return view
 }()
-
+```
+```
 private lazy var roomTextField: WSRTextField = {
     let view = WSRTextField()
     view.borderStyle = .roundedRect
     return view
 }()
-
+```
+```
 private lazy var createButton: WSRButton = {
     let view = WSRButton()
     view.text = "CREATE"
