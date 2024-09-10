@@ -1,5 +1,3 @@
-# WSR Swift Packager
-
 A lightweight, pure-Swift library for customizing your components and apply swift concurrency.
 
 ## Features
