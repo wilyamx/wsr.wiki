@@ -1,4 +1,4 @@
-## Basic UIs
+## Basic Components
 
 UI Declaration
 
