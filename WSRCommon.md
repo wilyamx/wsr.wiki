@@ -1,1 +1,1 @@
-WSRCommon
+Requires to `import WSRCommon` before using it.
