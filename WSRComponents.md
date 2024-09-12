@@ -557,3 +557,13 @@ extension WSREChatRoomListViewController {
 ```
 
 ## Activity Indicator
+
+```
+override func setupActions() {
+    activityButton.tapHandlerAsync = { _ in
+        await WSREIndicatorController.shared.show(message: "Fetching")
+        await Task.sleep(seconds: 3.0)
+        await WSREIndicatorController.shared.dismiss(message: "Fetching Done", type: .check(3))
+    }
+}
+```
