@@ -1,1 +1,1 @@
-WSRMedia
+Requires to `import WSRMedia` before using it.
