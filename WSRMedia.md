@@ -1,5 +1,35 @@
 Requires to `import WSRMedia` before using it.
 
+## FileLoader
+
+```
+final class SNKHomeViewModel {
+    private let fileLoader = WSRFileLoader()
+
+    func loadGameConfiguration(from filename: String) async throws {
+        guard SNKConstants.shared.gameConfig == nil else { return }
+
+        SNKConstants.shared.gameConfig = try await fileLoader.loadJSON(
+            SNKConstants.DEFAULT_GAME_CONFIG_FILE, SNKGameConfiguration.self
+        ) as? SNKGameConfiguration
+    }
+}
+
+Task {
+    do {
+        try await viewModel.loadGameConfiguration(from: SNKConstants.DEFAULT_GAME_CONFIG_FILE)
+        await viewModel.loadUserGameProgress(of: SNKConstants.shared.activeUser)
+    } catch {
+        if let error = error as? WSRFileLoaderError {
+            Task { await error.showAlert(in: self) }
+        }
+
+        // force to play the casual gameplay if error load game config
+        SNKConstants.shared.playMode = false
+    }
+}
+```
+
 ## Sound
 
 ```
