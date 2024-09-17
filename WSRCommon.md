@@ -45,6 +45,8 @@ class WSREPresentViewController: WSREViewController {
 
 ## Observable Object
 
+View Model
+
 ```
 final class SNGWeatherViewModel {
     var isLoading: WSRObservableObject<Bool> = WSRObservableObject(false)
@@ -86,6 +88,8 @@ final class SNGWeatherViewModel {
     }
 }
 ```
+
+View Controller
 
 ```
 class SNGWeatherViewController: SNGViewController {
