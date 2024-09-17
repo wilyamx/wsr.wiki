@@ -3,7 +3,7 @@ Requires to `import WSRStorage` before using it.
 ## UserDefaults + Property Wrapper
 
 ```
-class SNKConstants: NSObject {
+final class SNKConstants: NSObject {
 
     static var shared = SNKConstants()
 
