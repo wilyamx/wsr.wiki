@@ -1,6 +1,8 @@
 Requires to `import WSRStorage` before using it.
 
-## UserDefaults + Property Wrapper
+## WSRUserDefaultCodable
+
+## UserDefaults + Property Wrapper (UIKit)
 
 ```
 final class SNKConstants: NSObject {
