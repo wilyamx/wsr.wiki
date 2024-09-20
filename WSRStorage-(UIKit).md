@@ -13,12 +13,24 @@ final class SNKConstants: NSObject {
     }
 
     @WSRUserDefaultsReadAndWrite(SNKKeys.activeUser.rawValue, default: "")
-        var activeUser: String
+    var activeUser: String
 
     @WSRUserDefaultCodable(SNKKeys.leaderboard.rawValue)
-        var leaderboard: [SNKLeaderboardItemInfo]?
+    var leaderboard: [SNKLeaderboardItemInfo]?
 }
 
 SNKConstants.shared.activeUser = value
 SNKConstants.shared.leaderboard = []
+```
+
+## WSRUserDefaults_UIKit
+
+```
+@WSRUserDefaults_UIKit("name", default: "Default Name 1") private var name: String
+```
+
+## WSRUserDefaultsReadOnly
+
+```
+@WSRUserDefaultsReadOnly("name", defaultValue: "Default Name 2") private var nameGetter: String
 ```
