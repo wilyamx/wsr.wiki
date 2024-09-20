@@ -23,16 +23,16 @@ SNKConstants.shared.activeUser = value
 SNKConstants.shared.leaderboard = []
 ```
 
-## WSRUserDefaults_UIKit
+## @WSRUserDefaults_UIKit
 
 ```
 @WSRUserDefaults_UIKit("name", default: "Default Name 1") private var name: String
 ```
 
-## WSRUserDefaultsReadOnly
+## @WSRUserDefaultsReadOnly
 
 ```
 @WSRUserDefaultsReadOnly("name", defaultValue: "Default Name 2") private var nameGetter: String
 ```
 
-## WSRKeychain_UIKit
+## @WSRKeychain_UIKit
