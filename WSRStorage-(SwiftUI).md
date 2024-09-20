@@ -34,7 +34,7 @@ struct WSRECodableBindedView: View {
 }
 ```
 
-## WSRUserDefaultsReadOnly
+## @WSRUserDefaultsReadOnly
 
 ```
 @WSRUserDefaultsReadOnly("name", defaultValue: "Default Name 2") private var nameGetter: String
