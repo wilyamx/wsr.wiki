@@ -34,3 +34,5 @@ SNKConstants.shared.leaderboard = []
 ```
 @WSRUserDefaultsReadOnly("name", defaultValue: "Default Name 2") private var nameGetter: String
 ```
+
+## WSRKeychain_UIKit
